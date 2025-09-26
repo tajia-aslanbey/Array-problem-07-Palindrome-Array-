@@ -1,0 +1,1 @@
+# Array-problem-07-Palindrome-Array-
